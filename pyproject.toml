@@ -34,10 +34,10 @@ Changelog = "https://github.com/sourcestate-io/opencorpfilings/blob/main/CHANGEL
 ocf = "opencorpfilings.cli:main"
 
 [project.optional-dependencies]
-pdf = ["pypdf>=6,<7"]
+pdf = ["pypdf>=6,<8"]
 markdown = ["markdownify>=1.2,<2"]
 pandas = ["pandas>=2,<4"]
-dev = ["pytest>=8", "build>=1.2", "pypdf>=6,<7", "markdownify>=1.2,<2", "pandas>=2,<4"]
+dev = ["pytest>=8", "build>=1.2", "pypdf>=6,<8", "markdownify>=1.2,<2", "pandas>=2,<4"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
